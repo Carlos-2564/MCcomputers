@@ -1,4 +1,4 @@
-下载模组链接:
+下载模组链接:https://github.com/Carlos-2564/mcmod/releases
 # MC Computer
 
 **Put a real computer screen in your Minecraft world.** A Fabric mod that renders a live VNC desktop (a
