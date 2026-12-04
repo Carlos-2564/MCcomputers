@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": "mccomputer:heatsink",
+    "C": "mccomputer:chip",
+    "S": "mccomputer:silicon_wafer",
+    "P": "mccomputer:pcb"
+  },
+  "pattern": [
+    " H ",
+    "CSC",
+    " P "
+  ],
+  "result": {
+    "id": "mccomputer:cpu"
+  }
+}

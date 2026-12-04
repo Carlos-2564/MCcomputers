@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "mccomputer:plastic_sheet",
+    "W": "mccomputer:copper_wire"
+  },
+  "pattern": [
+    "PWP",
+    " W "
+  ],
+  "result": {
+    "id": "mccomputer:outlet"
+  }
+}

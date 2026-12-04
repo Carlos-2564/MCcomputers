@@ -1,0 +1,18 @@
+{
+  "advancements.mccomputer.main/root.title": "屏幕亮起来",
+  "advancements.mccomputer.main/root.description": "拿到第一台显示器",
+  "advancements.mccomputer.main/assemble.title": "五件套",
+  "advancements.mccomputer.main/assemble.description": "把 CPU、内存、显卡、主板、硬盘装进同一台机箱",
+  "advancements.mccomputer.main/power.title": "通上电",
+  "advancements.mccomputer.main/power.description": "让电脑用上燃烧中的发电机",
+  "advancements.mccomputer.main/online.title": "有画面了",
+  "advancements.mccomputer.main/online.description": "第一次让显示器亮起虚拟机的画面",
+  "advancements.mccomputer.main/tile.title": "拼起来",
+  "advancements.mccomputer.main/tile.description": "用至少 2×2 的显示器拼成一块画面",
+  "advancements.mccomputer.main/big_screen.title": "巨幕",
+  "advancements.mccomputer.main/big_screen.description": "摆下一台 3×3 大显示器",
+  "advancements.mccomputer.main/order.title": "下单",
+  "advancements.mccomputer.main/order.description": "用平板从商店订购一件零件",
+  "advancements.mccomputer.main/trade.title": "换外币",
+  "advancements.mccomputer.main/trade.description": "用绿宝石和图书管理员换美元"
+}

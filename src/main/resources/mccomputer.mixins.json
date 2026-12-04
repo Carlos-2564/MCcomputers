@@ -1,0 +1,11 @@
+{
+    "mixins":  [
+                   "MouseHandlerMixin"
+               ],
+    "package":  "dev.mcterm.mixin",
+    "injectors":  {
+                      "defaultRequire":  1
+                  },
+    "compatibilityLevel":  "JAVA_25",
+    "required":  true
+}

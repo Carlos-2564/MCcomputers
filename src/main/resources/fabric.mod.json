@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "mccomputer",
+  "version": "0.1.0",
+  "name": "MC Computer",
+  "description": "Shows a real VM desktop on an in-game screen (RFB client).",
+  "authors": ["lead"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["mccomputer.mixins.json"],
+  "entrypoints": {
+    "main": [
+      "dev.mcterm.McComputer"
+    ],
+    "client": [
+      "dev.mcterm.McComputerMod"
+    ],
+    "jade": [
+      "dev.mcterm.compat.JadeCompat"
+    ],
+    "jei_mod_plugin": [
+      "dev.mcterm.compat.JeiCompat"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}

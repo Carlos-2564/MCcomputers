@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "mccomputer:pcb",
+    "C": "mccomputer:chip",
+    "S": "mccomputer:silicon_wafer",
+    "W": "mccomputer:copper_wire"
+  },
+  "pattern": [
+    "PPP",
+    "CSC",
+    "WCW"
+  ],
+  "result": {
+    "id": "mccomputer:motherboard"
+  }
+}

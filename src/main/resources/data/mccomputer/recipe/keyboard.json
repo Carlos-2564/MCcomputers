@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": "mccomputer:plastic_sheet",
+    "C": "mccomputer:chip",
+    "S": "mccomputer:silicon_wafer"
+  },
+  "pattern": [
+    "PPP",
+    "CSC"
+  ],
+  "result": {
+    "id": "mccomputer:keyboard"
+  }
+}

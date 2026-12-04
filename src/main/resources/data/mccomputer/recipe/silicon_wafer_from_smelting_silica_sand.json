@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "group": "silicon_wafer",
+  "ingredient": "mccomputer:silica_sand",
+  "result": {
+    "id": "mccomputer:silicon_wafer"
+  }
+}

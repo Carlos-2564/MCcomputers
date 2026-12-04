@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "group": "aluminum_ingot",
+  "ingredient": "mccomputer:raw_aluminum",
+  "result": {
+    "id": "mccomputer:aluminum_ingot"
+  }
+}

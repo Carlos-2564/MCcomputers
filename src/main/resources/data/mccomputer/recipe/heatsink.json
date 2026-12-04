@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "mccomputer:aluminum_ingot"
+  },
+  "pattern": [
+    "AAA"
+  ],
+  "result": {
+    "id": "mccomputer:heatsink",
+    "count": 2
+  }
+}

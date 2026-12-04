@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "criterion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mccomputer:monitor"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "mccomputer:monitor"
+    },
+    "title": {
+      "translate": "advancements.mccomputer.main/root.title"
+    },
+    "description": {
+      "translate": "advancements.mccomputer.main/root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "mccomputer:gui/advancements/backgrounds/desktop"
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

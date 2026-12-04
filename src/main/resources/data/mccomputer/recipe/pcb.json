@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "mccomputer:copper_wire",
+    "C": "minecraft:copper_ingot",
+    "P": "mccomputer:plastic_sheet"
+  },
+  "pattern": [
+    "WCW",
+    "PPP"
+  ],
+  "result": {
+    "id": "mccomputer:pcb"
+  }
+}

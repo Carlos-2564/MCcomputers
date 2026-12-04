@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "mccomputer:block/outlet"
+    },
+    "facing=west": {
+      "model": "mccomputer:block/outlet",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "mccomputer:block/outlet",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "mccomputer:block/outlet",
+      "y": 270
+    }
+  }
+}

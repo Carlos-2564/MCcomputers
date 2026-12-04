@@ -1,0 +1,33 @@
+{
+  "parent": "mccomputer:main/order",
+  "criteria": {
+    "criterion": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": "mccomputer:dollar"
+        }
+      }
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "mccomputer:dollar"
+    },
+    "title": {
+      "translate": "advancements.mccomputer.main/trade.title"
+    },
+    "description": {
+      "translate": "advancements.mccomputer.main/trade.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

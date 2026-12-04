@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": "mccomputer:monitor",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "MMM",
+    "MIM",
+    "MMM"
+  ],
+  "result": {
+    "id": "mccomputer:big_monitor",
+    "count": 1
+  }
+}

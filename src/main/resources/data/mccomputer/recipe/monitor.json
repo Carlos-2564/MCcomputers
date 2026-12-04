@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "mccomputer:aluminum_ingot",
+    "G": "minecraft:glass_pane",
+    "W": "mccomputer:copper_wire"
+  },
+  "pattern": [
+    "AAA",
+    "GGG",
+    "AWA"
+  ],
+  "result": {
+    "id": "mccomputer:monitor",
+    "count": 1
+  }
+}

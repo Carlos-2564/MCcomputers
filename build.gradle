@@ -1,0 +1,93 @@
+plugins {
+    id 'java'
+    id 'net.fabricmc.fabric-loom' version '1.19.6'
+}
+
+group = 'dev.mcterm'
+version = '0.1.0'
+
+base {
+    archivesName = 'mccomputer'
+}
+
+repositories {
+    maven {
+        name = 'Fabric'
+        url = 'https://maven.fabricmc.net/'
+    }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:26.3"
+    implementation "net.fabricmc:fabric-loader:0.20.1"
+    implementation "net.fabricmc.fabric-api:fabric-api:0.165.0+26.3"
+    // Optional integrations: only needed to compile the compat classes, nothing links against
+    // them at runtime unless the player actually installed Jade / JEI. Drop the two jars into
+    // libs/ to build them; without them the classes below are skipped and the mod still builds.
+    if (file('libs/jade-26.3.5.jar').exists() || file('libs/jei-31.24.0.132.jar').exists()) {
+        compileOnly files('libs/jade-26.3.5.jar', 'libs/jei-31.24.0.132.jar')
+    }
+}
+
+sourceSets {
+    main {
+        // The two compat classes are entrypoints that only exist when their mod is installed, so a
+        // checkout without the jars in libs/ simply leaves them out of the build.
+        if (!file('libs/jade-26.3.5.jar').exists()) {
+            java.exclude 'dev/mcterm/compat/JadeCompat.java'
+        }
+        if (!file('libs/jei-31.24.0.132.jar').exists()) {
+            java.exclude 'dev/mcterm/compat/JeiCompat.java'
+        }
+    }
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+}
+
+loom {
+    runs {
+        client {
+            vmArg "-Dmccomputer.autoscreen=false"
+            vmArg "-Dmccomputer.host=127.0.0.1"
+            vmArg "-Dmccomputer.port=5910"
+            // gradle runClient -Pmccomputer.monitortest=true  -> auto-places a monitor wall + screenshots
+            vmArg "-Dmccomputer.monitortest=${project.findProperty('mccomputer.monitortest') ?: 'false'}"
+            // gradle runClient -Pmccomputer.guitest=true  -> fills a PC case and screenshots its GUI
+            vmArg "-Dmccomputer.guitest=${project.findProperty('mccomputer.guitest') ?: 'false'}"
+            vmArg "-Dmccomputer.oretest=${project.findProperty('mccomputer.oretest') ?: 'false'}"
+            // gradle runClient -Pmccomputer.shoptest=true  -> buys parts through the ordering tablet
+            vmArg "-Dmccomputer.shoptest=${project.findProperty('mccomputer.shoptest') ?: 'false'}"
+            vmArg "-Dmccomputer.linktest=${project.findProperty('mccomputer.linktest') ?: 'false'}"
+            // gradle runClient -Pmccomputer.bigtest=true  -> 3x3 big monitor: slicing, item placement, group break
+            vmArg "-Dmccomputer.bigtest=${project.findProperty('mccomputer.bigtest') ?: 'false'}"
+            // gradle runClient -Pmccomputer.tradetest=true  -> librarian dollar trades: registry + level pools
+            vmArg "-Dmccomputer.tradetest=${project.findProperty('mccomputer.tradetest') ?: 'false'}"
+            // gradle runClient -Pmccomputer.opentest=true  -> K on a 3x3 monitor: screen + mouse lock
+            vmArg "-Dmccomputer.opentest=${project.findProperty('mccomputer.opentest') ?: 'false'}"
+            // gradle runClient -Pmccomputer.advtest=true  -> grant the whole advancement tree and screenshot it
+            vmArg "-Dmccomputer.advtest=${project.findProperty('mccomputer.advtest') ?: 'false'}"
+            // gradle runClient -Pmccomputer.nomip=true  -> paint monitors without a mip chain (A/B)
+            vmArg "-Dmccomputer.nomip=${project.findProperty('mccomputer.nomip') ?: 'false'}"
+            // gradle runClient -Pmccomputer.world=<save folder>  -> jump straight into that world
+            def world = project.findProperty('mccomputer.world')
+            if (world) {
+                programArgs '--quickPlaySingleplayer', world.toString()
+            }
+            // the dev box has 4 GB of video memory; a maximised window makes 26.3 allocate ~128 MB terrain buffers
+            // until the GPU gives up, so the dev client is pinned to a smaller window (override with -Pmccomputer.width/-Pmccomputer.height)
+            def winW = project.findProperty('mccomputer.width') ?: '1280'
+            def winH = project.findProperty('mccomputer.height') ?: '720'
+            programArgs '--width', winW.toString(), '--height', winH.toString()
+        }
+    }
+}

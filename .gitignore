@@ -1,0 +1,31 @@
+# build output
+build/
+.gradle/
+out/
+classes/
+
+# dev run directory: worlds, logs, screenshots, downloaded jars
+run/
+
+# third party jars used for the optional Jade / JEI compile support
+libs/*.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# crash / heap dumps
+hs_err_pid*.log
+replay_pid*.log
+crash-*.txt

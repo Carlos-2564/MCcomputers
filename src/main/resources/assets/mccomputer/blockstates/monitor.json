@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=south,stand=true": { "model": "mccomputer:block/monitor" },
+    "facing=west,stand=true": { "model": "mccomputer:block/monitor", "y": 90 },
+    "facing=north,stand=true": { "model": "mccomputer:block/monitor", "y": 180 },
+    "facing=east,stand=true": { "model": "mccomputer:block/monitor", "y": 270 },
+    "facing=south,stand=false": { "model": "mccomputer:block/monitor_wall" },
+    "facing=west,stand=false": { "model": "mccomputer:block/monitor_wall", "y": 90 },
+    "facing=north,stand=false": { "model": "mccomputer:block/monitor_wall", "y": 180 },
+    "facing=east,stand=false": { "model": "mccomputer:block/monitor_wall", "y": 270 }
+  }
+}

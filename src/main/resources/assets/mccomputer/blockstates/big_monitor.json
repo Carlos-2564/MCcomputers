@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=south": { "model": "mccomputer:block/big_monitor" },
+    "facing=west": { "model": "mccomputer:block/big_monitor", "y": 90 },
+    "facing=north": { "model": "mccomputer:block/big_monitor", "y": 180 },
+    "facing=east": { "model": "mccomputer:block/big_monitor", "y": 270 }
+  }
+}

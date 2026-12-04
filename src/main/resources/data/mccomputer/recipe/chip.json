@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": "mccomputer:copper_wire",
+    "G": "minecraft:gold_nugget",
+    "S": "mccomputer:silicon_wafer",
+    "P": "mccomputer:plastic_sheet"
+  },
+  "pattern": [
+    " W ",
+    "GSG",
+    " P "
+  ],
+  "result": {
+    "id": "mccomputer:chip"
+  }
+}

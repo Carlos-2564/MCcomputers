@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "mccomputer:aluminum_ingot",
+    "M": "mccomputer:magnet",
+    "P": "mccomputer:pcb"
+  },
+  "pattern": [
+    "AAA",
+    "MPM"
+  ],
+  "result": {
+    "id": "mccomputer:hdd"
+  }
+}

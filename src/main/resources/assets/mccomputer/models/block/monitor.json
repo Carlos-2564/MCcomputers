@@ -1,0 +1,45 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "panel": "mccomputer:block/monitor",
+    "particle": "mccomputer:block/monitor"
+  },
+  "elements": [
+    {
+      "from": [0, 2, 6],
+      "to": [16, 16, 9],
+      "faces": {
+        "north": { "uv": [0, 0, 16, 16], "texture": "#panel" },
+        "south": { "uv": [0, 0, 16, 16], "texture": "#panel" },
+        "up": { "uv": [0, 0, 16, 3], "texture": "#panel" },
+        "down": { "uv": [0, 0, 16, 3], "texture": "#panel" },
+        "west": { "uv": [0, 0, 3, 16], "texture": "#panel" },
+        "east": { "uv": [0, 0, 3, 16], "texture": "#panel" }
+      }
+    },
+    {
+      "from": [7, 0, 7],
+      "to": [9, 2, 9],
+      "faces": {
+        "north": { "uv": [0, 0, 2, 2], "texture": "#panel" },
+        "south": { "uv": [0, 0, 2, 2], "texture": "#panel" },
+        "up": { "uv": [0, 0, 2, 2], "texture": "#panel" },
+        "down": { "uv": [0, 0, 2, 2], "texture": "#panel" },
+        "west": { "uv": [0, 0, 2, 2], "texture": "#panel" },
+        "east": { "uv": [0, 0, 2, 2], "texture": "#panel" }
+      }
+    },
+    {
+      "from": [4, 0, 6],
+      "to": [12, 1, 10],
+      "faces": {
+        "north": { "uv": [0, 0, 8, 1], "texture": "#panel" },
+        "south": { "uv": [0, 0, 8, 1], "texture": "#panel" },
+        "up": { "uv": [0, 0, 8, 4], "texture": "#panel" },
+        "down": { "uv": [0, 0, 8, 4], "texture": "#panel" },
+        "west": { "uv": [0, 0, 4, 1], "texture": "#panel" },
+        "east": { "uv": [0, 0, 4, 1], "texture": "#panel" }
+      }
+    }
+  ]
+}

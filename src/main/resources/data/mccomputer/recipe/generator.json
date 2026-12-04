@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "mccomputer:aluminum_ingot",
+    "W": "mccomputer:copper_wire",
+    "C": "mccomputer:chip",
+    "M": "mccomputer:magnet"
+  },
+  "pattern": [
+    "AWA",
+    "WCW",
+    "AMA"
+  ],
+  "result": {
+    "id": "mccomputer:generator"
+  }
+}

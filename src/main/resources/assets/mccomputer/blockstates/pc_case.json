@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "mccomputer:block/pc_case" }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "mccomputer:aluminum_ingot",
+    "P": "mccomputer:plastic_sheet"
+  },
+  "pattern": [
+    "AAA",
+    "P P"
+  ],
+  "result": {
+    "id": "mccomputer:pc_case",
+    "count": 1
+  }
+}

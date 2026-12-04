@@ -1,0 +1,28 @@
+{
+  "parent": "mccomputer:main/root",
+  "criteria": {
+    "criterion": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "mccomputer:monitor"
+    },
+    "title": {
+      "translate": "advancements.mccomputer.main/tile.title"
+    },
+    "description": {
+      "translate": "advancements.mccomputer.main/tile.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

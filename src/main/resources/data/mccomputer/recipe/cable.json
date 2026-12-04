@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "mccomputer:copper_wire",
+    "mccomputer:plastic_sheet"
+  ],
+  "result": {
+    "id": "mccomputer:cable",
+    "count": 4
+  }
+}

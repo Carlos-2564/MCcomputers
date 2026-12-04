@@ -1,0 +1,28 @@
+{
+  "parent": "mccomputer:main/power",
+  "criteria": {
+    "criterion": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "mccomputer:tablet"
+    },
+    "title": {
+      "translate": "advancements.mccomputer.main/online.title"
+    },
+    "description": {
+      "translate": "advancements.mccomputer.main/online.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
