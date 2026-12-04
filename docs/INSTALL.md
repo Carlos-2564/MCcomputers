@@ -17,7 +17,7 @@
 
 模组自己不会创建虚拟机，它只是一个"显示器 + 键鼠"通道，连的是一个已经开着的 VNC：
 
-1. 打开 VMware Workstation，启动你的虚拟机（例如 `D:\VMVM\Win10Edu\Win10Edu.vmx`）。
+1. 打开 VMware Workstation，启动你的虚拟机（就是你放 `.vmx` 的那个文件夹，例如 `D:\VM\Win10\Win10.vmx`）。
 2. 在该虚拟机**关机状态下**，编辑 `.vmx` 文件，加入三行：
    ```
    RemoteDisplay.vnc.enabled = "TRUE"

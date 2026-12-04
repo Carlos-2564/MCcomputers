@@ -1,7 +1,8 @@
 import os
 from PIL import Image, ImageDraw
 
-root = r"D:\MCTerminal\mcmod\src\main\resources\assets\mccomputer\textures"
+ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "main", "resources")
+root = os.path.join(ROOT, "assets", "mccomputer", "textures")
 os.makedirs(os.path.join(root, "block"), exist_ok=True)
 os.makedirs(os.path.join(root, "item"), exist_ok=True)
 

@@ -2,7 +2,9 @@
 import json
 import os
 
-ROOT = r"D:\MCTerminal\mcmod\src\main\resources"
+ROOT = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "main", "resources"
+)
 DATA = os.path.join(ROOT, "data", "mccomputer", "advancement")
 ICONS = os.path.join(ROOT, "assets", "mccomputer", "textures", "gui", "advancements", "backgrounds")
 

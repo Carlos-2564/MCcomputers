@@ -5,7 +5,9 @@ import os
 
 from PIL import Image, ImageDraw
 
-ROOT = r"D:\MCTerminal\mcmod\src\main\resources"
+ROOT = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "main", "resources"
+)
 ASSETS = os.path.join(ROOT, "assets", "mccomputer")
 DATA = os.path.join(ROOT, "data", "mccomputer")
 

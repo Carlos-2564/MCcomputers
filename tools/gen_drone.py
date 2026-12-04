@@ -10,7 +10,10 @@ Layout:
 from PIL import Image, ImageDraw
 import os
 
-OUT = r"D:\MCTerminal\mcmod\src\main\resources\assets\mccomputer\textures\entity\delivery_drone.png"
+ROOT = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "main", "resources"
+)
+OUT = os.path.join(ROOT, "assets", "mccomputer", "textures", "entity", "delivery_drone.png")
 
 DARK = (38, 41, 46)
 BODY = (66, 72, 80)

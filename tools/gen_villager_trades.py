@@ -11,7 +11,9 @@ import io
 import json
 import os
 
-ROOT = r'D:\MCTerminal\mcmod\src\main\resources'
+ROOT = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "main", "resources"
+)
 
 # level -> (emeralds wanted, dollars given, max uses, xp)
 TRADES = {

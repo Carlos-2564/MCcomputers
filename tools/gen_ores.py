@@ -9,9 +9,11 @@ import zipfile
 
 from PIL import Image, ImageDraw
 
-JAR = r"C:\Users\kobe branket\.gradle\caches\fabric-loom\26.3\minecraft-merged.jar"
-TEX = r"D:\MCTerminal\mcmod\src\main\resources\assets\mccomputer\textures"
-REF = r"D:\MCTerminal\mcmod\run\vanilla_ref"
+JAR = os.environ.get("MCC_MINECRAFT_JAR", os.path.expanduser(
+    "~/.gradle/caches/fabric-loom/26.3/minecraft-merged.jar"
+))
+TEX = os.path.join(ROOT, "assets", "mccomputer", "textures")
+REF = os.path.join(ROOT, os.pardir, os.pardir, os.pardir, "run", "vanilla_ref")
 
 
 def vanilla(name, kind="block"):
