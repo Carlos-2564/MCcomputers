@@ -80,7 +80,7 @@ RemoteDisplay.vnc.key     = ""
 3. Launch the game and press `L` to confirm the mod loaded (an extra advancement tab appears), or `/give`
    yourself the blocks.
 
-Detailed steps, recipes and troubleshooting: [docs/INSTALL.md](docs/INSTALL.md) (currently Chinese only).
+Detailed steps, recipes and troubleshooting: [docs/INSTALL_en.md](docs/INSTALL_en.md).
 
 ## Tunables
 

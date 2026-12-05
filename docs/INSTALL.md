@@ -1,3 +1,5 @@
+[English](INSTALL_en.md) · **简体中文**
+
 # MC Computer 0.1.0 — 安装说明
 
 把 Minecraft 26.3 里的方块显示器变成你 VMware 虚拟机的真实桌面，键盘鼠标可以直接操作那台虚拟机。
