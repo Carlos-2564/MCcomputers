@@ -130,7 +130,7 @@ docs/                      安装说明与截图
 
 进度标签页（自检截图，右下角是授予时的 toast）：
 
-![进度](docs/images/advancements.png)
+![进度](docs/images/2026-12-06_20.03.08.png)
 
 ## 已知限制
 
