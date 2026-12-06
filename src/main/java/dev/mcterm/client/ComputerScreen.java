@@ -66,14 +66,13 @@ public class ComputerScreen extends RemoteScreen {
                     this.view.texW(), this.view.texH());
         }
 
-        String hint = this.mouseLocked
-                ? "mouse captured   TAB: release   ESC: close"
-                : "mouse absolute   TAB: capture   ESC: close";
-        graphics.text(this.font, Component.literal(hint), 8, this.height - 14, 0xFFA0A0A0);
+        Component hint = Component.translatable(this.mouseLocked
+                ? "screen.mccomputer.mouse_captured"
+                : "screen.mccomputer.mouse_released");
+        graphics.text(this.font, hint, 8, this.height - 14, 0xFFA0A0A0);
         graphics.text(this.font,
-                Component.literal(this.view.status() + "  " + this.view.texW() + "x" + this.view.texH()
-                        + "  pointer " + (int) this.vx + "," + (int) this.vy
-                        + "  zoom " + String.format(Locale.ROOT, "%.2f", this.scale)),
+                Component.translatable("screen.mccomputer.status_line", this.view.status(), (int) this.vx,
+                        (int) this.vy, String.format(Locale.ROOT, "%.2f", this.scale)),
                 8, 8, 0xFFE0E0E0);
     }
 }

@@ -189,13 +189,18 @@ public class MonitorControlScreen extends RemoteScreen {
     }
 
     private void drawHint(GuiGraphicsExtractor graphics) {
-        int y = Math.min(this.height - 12, this.panelY + this.panelH + 10);
-        graphics.text(this.font, HINT, (this.width - this.font.width(HINT)) / 2, y, HINT_COLOR);
+        int modeY = this.height - 12;
+        int hintY = Math.min(this.panelY + this.panelH + 10, modeY - 22);
+        graphics.text(this.font, HINT, (this.width - this.font.width(HINT)) / 2, hintY, HINT_COLOR);
+
         // The mouse mode has to be visible: otherwise "captured but nothing moves" looks broken.
-        String mode = this.mouseLocked
-                ? "mouse captured   TAB: release   ESC: close"
-                : "mouse absolute   TAB: capture   ESC: close";
-        graphics.text(this.font, Component.literal(mode + "   pointer " + (int) this.vx + "," + (int) this.vy),
-                8, this.height - 12, 0xFF8A8A8A);
+        // Left and right edges keep clear of the hotbar in the middle.
+        Component mode = Component.translatable(this.mouseLocked
+                ? "screen.mccomputer.mouse_captured"
+                : "screen.mccomputer.mouse_released");
+        Component pointer = Component.translatable("screen.mccomputer.monitor_pointer",
+                (int) this.vx, (int) this.vy);
+        graphics.text(this.font, mode, 8, modeY, 0xFF8A8A8A);
+        graphics.text(this.font, pointer, this.width - 8 - this.font.width(pointer), modeY, 0xFF8A8A8A);
     }
 }

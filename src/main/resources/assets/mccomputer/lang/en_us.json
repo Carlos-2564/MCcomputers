@@ -118,5 +118,21 @@
   "advancements.mccomputer.main/order.title": "First Order",
   "advancements.mccomputer.main/order.description": "Order a part with the tablet",
   "advancements.mccomputer.main/trade.title": "Foreign Currency",
-  "advancements.mccomputer.main/trade.description": "Trade emeralds for dollars with a librarian"
+  "advancements.mccomputer.main/trade.description": "Trade emeralds for dollars with a librarian",
+  "screen.mccomputer.mouse_captured": "mouse captured   TAB: release   ESC: close",
+  "screen.mccomputer.mouse_released": "mouse free   TAB: capture   ESC: close",
+  "screen.mccomputer.monitor_pointer": "pointer %s,%s",
+  "screen.mccomputer.status_line": "%s   pointer %s,%s   zoom %s",
+  "item.mccomputer.bauxite_ore": "Bauxite Ore",
+  "item.mccomputer.cable": "Cable",
+  "item.mccomputer.deepslate_bauxite_ore": "Deepslate Bauxite Ore",
+  "item.mccomputer.deepslate_tin_ore": "Deepslate Tin Ore",
+  "item.mccomputer.generator": "Generator",
+  "item.mccomputer.keyboard": "Keyboard",
+  "item.mccomputer.monitor": "Monitor",
+  "item.mccomputer.big_monitor": "Large Monitor (3x3)",
+  "item.mccomputer.mouse": "Mouse",
+  "item.mccomputer.outlet": "Power Socket",
+  "item.mccomputer.pc_case": "PC Case",
+  "item.mccomputer.tin_ore": "Tin Ore"
 }
