@@ -144,7 +144,7 @@ docs/                      installation guide and screenshots
 
 The advancement tab (a self-test screenshot; the toast in the bottom-right is a grant):
 
-![Achivement](D：/MCTerminal/mcmod/docs/images/2026-12-06_20.03.08.png)
+![Achievement](docs/images/2026-12-06_20.03.08.png)
 
 ## Known limitations
 
