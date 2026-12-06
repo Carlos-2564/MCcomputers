@@ -144,7 +144,8 @@ docs/                      installation guide and screenshots
 
 The advancement tab (a self-test screenshot; the toast in the bottom-right is a grant):
 
-![Advancements](docs/images/advancements.png)
+![Advancements](<img width="2560" height="1511" alt="2026-12-06_20 03 08" src="https://github.com/user-attachments/assets/e901e1e2-f840-4dc2-a659-7af6fcad4071" />
+)
 
 ## Known limitations
 
