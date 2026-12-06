@@ -128,7 +128,7 @@ docs/                      安装说明与截图
 |---|---|
 | ![支架](docs/images/monitor-stand.png) | ![拼屏](docs/images/monitor-wall.png) |
 
-进度标签页（自检截图，右下角是授予时的 toast）：
+进度标签页
 
 ![进度](docs/images/2026-12-06_20.03.08.png)
 
