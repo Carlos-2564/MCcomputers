@@ -142,7 +142,7 @@ docs/                      installation guide and screenshots
 |---|---|
 | ![Stand](docs/images/monitor-stand.png) | ![Wall](docs/images/monitor-wall.png) |
 
-The advancement tab (a self-test screenshot; the toast in the bottom-right is a grant):
+The advancement tab 
 
 ![Achievement](docs/images/2026-12-06_20.03.08.png)
 
